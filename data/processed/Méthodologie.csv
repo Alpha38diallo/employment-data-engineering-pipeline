@@ -1,0 +1,26 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2
+,,Estimations trimestrielles d'emploi salarié
+,,
+,,
+,,Définitions
+,,
+,,"Les Estimations d’emploi ont pour objectif de comptabiliser le nombre de personnes en emploi, tel que répertorié dans les sources administratives (déclarations des employeurs et des indépendants). "
+,,
+,,Source
+,,
+,,"Estimations trimestrielles : nombre de personnes en emploi salarié, mesuré en fin de trimestre. Les résultats du trimestre T sont publiés au trimestre T+1."
+,,
+,,Estimations annuelles : nombre de personnes en emploi (salarié ou non) mesuré sur la dernière semaine de l'année. Cette mesure est plus précise que celle des Estimations trimestrielles mais elle est disponible avec retard.
+,,Documentation
+,,
+,,Note méthodologique courte
+,,Documentation sur les Estimations d'emploi
+,,Emploi - quelle source pour quel usage ?
+,,
+,,Révision entre les publications trimestrielles successives
+,,
+,,"Lors de la publication de l’estimation de l’emploi salarié à 60 jours, les données portant sur les trimestres antérieurs sont susceptibles d’être révisées. "
+,,"D’une part, les données brutes peuvent être revues, soit du fait de la prise en compte d’informations nouvelles (déclarations retardataires, etc.) ou de traitements complémentaires, soit suite à la prise en compte de nouvelles estimations annuelles."
+,,"D’autre part, chaque trimestre, l’actualisation des coefficients de variations saisonnières conduit à légèrement réviser l’ensemble des séries publiées. Plus précisément, les modèles de correction des variations saisonnières sont recalculés une fois par an, au moment de la publication des résultats du premier trimestre de l’année. Lors des publications relatives aux autres trimestres, les coefficients saisonniers sont révisés à modèles inchangés."
+,,
+,,"Les révisions depuis le 1er trimestre 2017 sont présentées dans l'onglet ""Révisions""."
